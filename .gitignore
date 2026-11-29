@@ -4,3 +4,6 @@ data.db
 .DS_Store
 *.log
 .vite
+deploy-secrets.env
+dist-server
+.wrangler
